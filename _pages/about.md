@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-The _Locally Owned & Managed_ Systems (LOOM) Lab conducts **human-computer interaction research** that tries to understand how communities design and use networked information systems to strengthen community values, sovereignty, and self-determination. 
+The _Locally Owned & Managed_ Systems (LOOM) Lab conducts **human-computer interaction research** that studies how communities design and use networked information systems to strengthen community values, sovereignty, and self-determination. 
 
 The lab is directed by Dr. Morgan Vigil-Hayes, currently an associate professor in the [Media & Information Department](https://comartsci.msu.edu/departments/media-and-information) at Michigan State University.
 
