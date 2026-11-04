@@ -11,15 +11,16 @@ If you are interested in working with my lab, please email me.
 
 | **Name** | **Website** | **Dissertation/Thesis/Project** |
 | -------- | ----------- | ---------------------- |
-|Shelby Hagemann (PhD Inf & Computing '27 @ NAU) | [LinkedIn](https://www.linkedin.com/in/shelbyhagemann/) | _Design Choices that Influence Engagement in Civic Technologies_ |
-|Xiaoyu "Derick" Yang (PhD Inf & Media '30 @ MSU) | [Website](https://derickyang.notion.site) | TBD |
+|Shelby Hagemann (PhD Inf & Computing '27 @ NAU) | [LinkedIn](https://www.linkedin.com/in/shelbyhagemann/) | Dissertation: _Design Choices that Influence Engagement in Civic Technologies_ |
+|Xiaoyu "Derick" Yang (PhD Inf & Media '30 @ MSU) | [Website](https://derickyang.notion.site) | Project: _Piloting NetGauge Games in Michigan_ |
+|Mahesha Withanalage (PhD Inf & Computing '29 @ MSU) | [Website](https://comartsci.msu.edu/our-people/mahesha-withanalage) | Project: _Co-Designing Games for the Sunrise App with Indigenous Adults with Disabilities_|
 
 ## Undergraduate Students
 If you are interested in getting project-based experience in a lab, please email me.
 
 | **Name** | **Website** | **Project** |
 | -------- | ----------- | ---------------------- |
-| Jason Cox (BS IS '26) | TBD | CellWatch dashboard extension. |
+|Emmanuel Luk (BA IS '26)| [LinkedIn](https://www.linkedin.com/in/emmanuelluk/) | Measuring meaningful connectivity |
 
 # Former Students
 

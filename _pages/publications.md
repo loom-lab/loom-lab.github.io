@@ -4,9 +4,15 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+## 2027
+Morgan Vigil-Hayes and Yuxuan Wang. By the People, for the People: What Two Decentralized Network Communities Reveal about Collective Infrastructure Sovereignty, _to appear in_ ACM GROUP 2027.
+
 ## 2026
 
-Shelby Hagemann, Ferran Altarriba Bertran, Elena Márquez Segura, Jared Duval, Morgan Vigil-Hayes. “Chasing Play Potentials in Place for Innovative Mobile Crowdsensing” _to appear in ACM DIS 2026 Conference Workshops Track, Singapore_
+Jared Duval, Cole Pendergraft, Taylen Johnson, Olivia Vester, Chaithanya Heblikar, Hunter Beach, Shelby Hagemann, Md Nazmul Hossain, Varna Gobbur, Alison Graham, and Morgan Vigil-Hayes. 2026. NetGauge Games Platform: Connecting People and Place while Crowdsourcing Broadband Measurements. ACM Trans. Comput.-Hum. Interact. Just Accepted (August 2026). [Link](https://doi-org/10.1145/3842666)
+
+Shelby Hagemann, Jared Duval, Ferran Altarriba Bertran, Elena Márquez Segura, and Morgan Vigil-Hayes. 2026. Chasing Play Potentials in Place for Innovative Mobile Crowdsensing. In Companion Publication of the 2026 ACM Designing Interactive Systems Conference (DIS '26 Companion). Singapore, Singapore. [Link](https://dl.acm.org/doi/full/10.1145/3802974.3808015)
+
 
 Saroj Pakkula, Shelby Hagemann, Ashish Amresh, and Morgan Vigil-Hayes. “An Offline-First Modular mHealth Platform for Rural Youth Mental Wellness” _to appear as a short paper to ACM MobiSys ‘26 as a Poster._
 
