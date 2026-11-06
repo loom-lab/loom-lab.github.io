@@ -14,11 +14,11 @@ Jared Duval, Cole Pendergraft, Taylen Johnson, Olivia Vester, Chaithanya Heblika
 Shelby Hagemann, Jared Duval, Ferran Altarriba Bertran, Elena Márquez Segura, and Morgan Vigil-Hayes. 2026. Chasing Play Potentials in Place for Innovative Mobile Crowdsensing. In Companion Publication of the 2026 ACM Designing Interactive Systems Conference (DIS '26 Companion). Singapore, Singapore. [Link](https://dl.acm.org/doi/full/10.1145/3802974.3808015)
 
 
-Saroj Pakkula, Shelby Hagemann, Ashish Amresh, and Morgan Vigil-Hayes. “An Offline-First Modular mHealth Platform for Rural Youth Mental Wellness” _to appear as a short paper to ACM MobiSys ‘26 as a Poster._
+Saroj Kaashyap Pokkula, Shelby Hagemann, Ashish Amresh, and Morgan Vigil-Hayes. 2026. Poster: An Offline-First Modular mHealth Platform for Rural Youth Mental Wellness. In Proceedings of the 24th Annual International Conference on Mobile Systems, Applications and Services Companion (MobiSys Companion '26). Cambridge, UK, 19–20. [Link](https://doi-org.proxy2.cl.msu.edu/10.1145/3812835.3814859)
 
 Danielle Gartner, Ceco Maples, Kehli Henry, and Morgan Vigil-Hayes. “Ownership, Design, and Development of mHealth Interventions for Indigenous Maternal and Infant Health and Wellbeing: A Scoping Review” _to appear in the Annual Meeting of the Society for Pediatric and Perinatal Epidemiologic Research (SPER 2026) as a Poster_
 
-Marisa Elena Duarte, Pankti Darshan Shukla, and Morgan Vigil-Hayes. 2026. Indigenous Computational Futures 2025: How Land and People Inspire Radical Design. interactions 33, 3 (May - June 2026), 7–9. [Link](https://doi.org/10.1145/3803766)
+Marisa Elena Duarte, Pankti Darshan Shukla, and Morgan Vigil-Hayes. 2026. Indigenous Computational Futures 2025: How Land and People Inspire Radical Design. Interactions 33, 3 (May - June 2026), 7–9. [Link](https://doi.org/10.1145/3803766)
 
 Beatriz Palacios Abad, David Peeler, Amanda Meng, Ellen Zegura, Elizabeth Belding, and Morgan Vigil-Hayes. 2026. DEMO: CellWatch. In Proceedings of the 27th International Workshop on Mobile Computing Systems and Applications (HotMobile '26). Association for Computing Machinery, New York, NY, USA, 167. [Link](https://doi.org/10.1145/3789514.3796247)
 

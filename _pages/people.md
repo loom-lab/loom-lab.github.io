@@ -14,6 +14,7 @@ If you are interested in working with my lab, please email me.
 |Shelby Hagemann (PhD Inf & Computing '27 @ NAU) | [LinkedIn](https://www.linkedin.com/in/shelbyhagemann/) | Dissertation: _Design Choices that Influence Engagement in Civic Technologies_ |
 |Xiaoyu "Derick" Yang (PhD Inf & Media '30 @ MSU) | [Website](https://derickyang.notion.site) | Project: _Piloting NetGauge Games in Michigan_ |
 |Mahesha Withanalage (PhD Inf & Computing '29 @ MSU) | [Website](https://comartsci.msu.edu/our-people/mahesha-withanalage) | Project: _Co-Designing Games for the Sunrise App with Indigenous Adults with Disabilities_|
+| Yuxuan Wang (PhD Inf & Media '29 @ MSU) | | Project: _Humans of Decentralized Wireless Networks_|
 
 ## Undergraduate Students
 If you are interested in getting project-based experience in a lab, please email me.
